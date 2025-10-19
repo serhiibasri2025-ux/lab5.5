@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PR5.5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{488F564A-02E8-8623-6C8C-28FC305B3C2F}|..\\UnitTest5\\UnitTest5.vcxproj|D:\\UnitTest5\\UnitTest5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A252EC33-2047-4795-9D37-DD91AF7EBE14}|PR5.5.vcxproj|D:\\PR5.5\\PR5.5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A252EC33-2047-4795-9D37-DD91AF7EBE14}|PR5.5.vcxproj|solutionrelative:PR5.5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest5.cpp",
+              "DocumentMoniker": "D:\\UnitTest5\\UnitTest5.cpp",
+              "RelativeDocumentMoniker": "..\\UnitTest5\\UnitTest5.cpp",
+              "ToolTip": "D:\\UnitTest5\\UnitTest5.cpp",
+              "RelativeToolTip": "..\\UnitTest5\\UnitTest5.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-18T13:38:49.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PR5.5.cpp",
+              "DocumentMoniker": "D:\\PR5.5\\PR5.5.cpp",
+              "RelativeDocumentMoniker": "PR5.5.cpp",
+              "ToolTip": "D:\\PR5.5\\PR5.5.cpp",
+              "RelativeToolTip": "PR5.5.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-18T13:38:17.59Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
